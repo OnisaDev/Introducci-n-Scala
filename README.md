@@ -14,7 +14,7 @@ Herramientas de entorno: Coursier (cs setup), JVM (Adoptium/Temurin).
 
 IDEs: Visual Studio Code (con extensión Metals) y Eclipse.
 
-💡 Retos y Soluciones (Esto es lo que más gusta a los reclutadores)
+💡 Retos y Soluciones
 Durante el desarrollo, me encontré con dificultades técnicas que resolví de la siguiente manera:
 
 Problema: Incompatibilidad de plugins en Eclipse IDE para Scala 3.
